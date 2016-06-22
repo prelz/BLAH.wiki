@@ -1,7 +1,7 @@
 * [BLAH Protocol rules](#blahp-rules)
 * [Classad rules](#classad-rules)
 
-![](http://imgs.xkcd.com/comics/backslashes.png)
+![<a href="http://xkcd.com/1638/"/>](http://imgs.xkcd.com/comics/backslashes.png)
 
 ### <a name="blahp-rules"><a/> BLAH Protocol rules
 In the BLAH protocol the characters with a special meaning are:
