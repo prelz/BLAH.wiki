@@ -15,7 +15,6 @@ In the BLAH protocol the characters with a special meaning are:
 
 These characters need to be escaped with a backslash when inserted as a literal.<br>
 Note that quotes have no special meaning and need not to be escaped.
-
-Both the commands received and the results sent by the blahp daemon are formatted according to this rule, so both an encoding and a decoding function are needed by the daemon.
+The escaping rules are applied to both input (command lines) and output (result lines and return lines).
  
 ### Shell rules
