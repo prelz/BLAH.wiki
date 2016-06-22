@@ -7,14 +7,14 @@ Within the job submission classad, two attributes use a special quoting rule: **
 These attributes are composed of multiple elements (i.e. single argument or single variable assignment), separated by spaces. Single-quotes are used to quote spaces and single-quotes within individual elements. The single-quotes can be used to quote an entire element or just part of one. Within single-quotes, a single-quote that appears in the element must be repeated.
 
 An example:
-
-`Arguments: a '''b''' 'c d' e' 'f ''''`
-`arg 1: a`
-`arg 2: 'b'`
-`arg 3: c d`
-`arg 4: e f`
-`arg 5: '`
-
+```
+Arguments: a '''b''' 'c d' e' 'f ''''
+arg 1: a
+arg 2: 'b'
+arg 3: c d
+arg 4: e f
+arg 5: '
+```
 
 ### BLAHP rules
 In the BLAH protocol the characters with a special meaning are:
