@@ -18,7 +18,8 @@ The escaping rules are applied to both input (command lines) and output (result 
 
 ### <a name="classad-rules"><a/> Classad rules
 
-Within the job submission classad, two attributes use a special quoting rule: **Arguments** and **Environment**.
+I'm not going into general classad quoting rules, as the classad library takes care of that. Using the library to extract information from a classad should always produce properly _unescaped_ values.<br/>
+Still, within the job submission classad two attributes use a special quoting rule: **Arguments** and **Environment**.
 These attributes are composed of multiple elements (i.e. single argument or single variable assignment), separated by spaces. Single-quotes are used to quote spaces and single-quotes within individual elements. The single-quotes can be used to quote an entire element or just part of one. Within single-quotes, a single-quote that appears in the element must be repeated.
 
 An example:
